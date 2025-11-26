@@ -38,3 +38,31 @@ Install and enable the module as usual.
 
 1) Now that the secret is available, you could add the corresponding Key entity: Add a new key through the Key module UI, then select Pantheon Secret as the key provider and your secret name from the dropdown
 1) Use the Key where it is needed.
+
+## Issues
+
+Bugs and Feature requests should be reported in the Issue Queue:
+https://github.com/backdrop-contrib/pantheon_secrets/issues
+
+## Current Maintainers
+
+- Juan Olalla (https://github.com/juanolalla)
+- Seeking additional maintainers
+
+
+## Credits
+
+- Ported to Backdrop CMS by Juan Olalla (https://github.com/juanolalla)
+- Maintained for Drupal by Kevin Porras (https://www.drupal.org/u/kporras07)
+- Maintained for Drupal by anaispantheor (https://www.drupal.org/u/anaispantheor)
+- Maintained for Drupal by Greg Anderson (https://www.drupal.org/u/greg1anderson)
+- Maintained for Drupal by Phil Tyler (https://www.drupal.org/u/pwtyler)
+- Maintained for Drupal by Roshny Kunjappan (https://www.drupal.org/u/roshnykunjappan)
+- Maintained for Drupal by Scott Buscemi (https://www.drupal.org/u/scottbuscemi)
+- Maintained for Drupal by pantheon-ci (https://www.drupal.org/u/pantheon-ci)
+- Initial Drupal development by Kevin Porras (https://www.drupal.org/u/kporras07)
+
+## License
+
+This project is GPL v2 software. See the LICENSE.txt file in this directory for
+complete text.
