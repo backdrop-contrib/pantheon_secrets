@@ -4,21 +4,6 @@
  * Key provider plugin for Pantheon secrets (Backdrop).
  */
 
-// Declare the plugin to Backdrop’s plugin manager.
-$plugin = array(
-  'label' => t('Pantheon'),
-  'description' => t('Retrieve a key from a Pantheon secret.'),
-  'storage method' => 'pantheon',
-  'key value' => array(
-    'accepted' => FALSE,
-    'required' => FALSE,
-  ),
-  'default configuration' => 'key_provider_pantheon_default_configuration',
-  'build configuration form' => 'key_provider_pantheon_build_configuration_form',
-  'validate configuration form' => 'key_provider_pantheon_validate_configuration_form',
-  'get key value' => 'key_provider_pantheon_get_key_value',
-);
-
 /**
  * Default plugin configuration.
  */
